@@ -1,0 +1,24 @@
+{
+  "crs": "EPSG:32639",
+  "transform": [
+    29.984119882844894,
+    0.0,
+    389517.9644585985,
+    0.0,
+    -29.98780495472161,
+    4489616.64753595
+  ],
+  "height": 938,
+  "width": 1002,
+  "bands": [
+    "B02",
+    "B03",
+    "B04",
+    "B08",
+    "B11",
+    "B12"
+  ],
+  "input_units": "Sentinel-2 L2A surface reflectance",
+  "test_landsat_date": "2025-08-30",
+  "test_sentinel_date": "2025-09-01"
+}
